@@ -1,0 +1,209 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="UserMasterPage.master.cs" Inherits="UserMasterPage" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head id="Head1" runat="server">
+    <!-- Basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+    <!-- Site Metas -->
+    <title>Sairam Ceramics</title>  
+    <meta name="keywords" content="Sairam Ceramics, Products, Business">
+    <meta name="description" content="Sairam Ceramics - Your one-stop shop for quality products.">
+    <meta name="author" content="SS Traders">
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="images/slogo.jpg" />
+    <link rel="apple-touch-icon" href="images/slogo.jpg">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+<style>
+    /* Stylish Navbar Toggle Button */
+.navbar-toggler {
+    background: linear-gradient(135deg, #E590F4,#C618E5); /* Gradient Blue & Purple */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(42, 144, 255, 0.4); /* Soft Glow */
+}
+
+/* Icon Styling */
+.navbar-toggler i {
+    font-size: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Hover Effects */
+.navbar-toggler:hover {
+    box-shadow: 0px 8px 20px rgba(42, 144, 255, 0.6); /* Enhanced Glow */
+    transform: scale(1.05);
+}
+
+/* Active Effect */
+.navbar-toggler:active {
+    transform: scale(0.95);
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+    .navbar-toggler {
+        padding: 10px 14px;
+        font-size: 16px;
+    }
+    .navbar-toggler i {
+        font-size: 18px;
+    }
+}
+</style>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Add these if they are missing -->
+
+    <!-- jQuery (Load first) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Bootstrap JavaScript (Required for scrollspy) -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+
+<!-- Owl Carousel (Ensure it's available) -->
+<script src="js/owl.carousel.js"></script>
+
+<!-- Custom JS (Load last) -->
+<script src="js/custom.js"></script>
+
+    <script src="js/modernizr.js"></script> <!-- Modernizr -->
+    <!-- jQuery and Bootstrap JS (Ensure these are included in your project) -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.0/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery and Bootstrap JS (Ensure these are included) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.0/js/bootstrap.bundle.min.js"></script>
+<script>
+    $(document).ready(function () {
+        // Close navbar when clicking a menu item (for mobile devices)
+        $(".nav-link").click(function () {
+            $("#navbarResponsive").collapse("hide");
+        });
+    });
+</script>
+
+
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <asp:ContentPlaceHolder id="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!-- LOADER -->
+        <div id="preloader">
+            <div id="main-ld">
+                <div id="loader"></div>  
+            </div>
+        </div><!-- end loader -->
+    
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container-fluid">
+                <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                    <img class="img-fluid" src="images/slogo.jpg" alt="" style="width: 150px; height: 100px;" />
+                </a>
+               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+    aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+    Menu <i class="fa fa-bars"></i>
+</button>
+
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="home.aspx">Home</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="view_items.aspx">Purchase</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="Request_New_Design.aspx">Create Own Design</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="view_orders.aspx">My Orders</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="search.aspx">Search</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="User_Profile.aspx">My Profile</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="login.aspx">Log Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+   
+         <!-- Footer -->
+            <div class="copyrights">
+                <div class="container-fluid">
+                    <div class="footer-distributed">
+                        <div class="footer-left">
+                            <p class="footer-links">
+                                <a href="#">Home</a>
+                                <a href="#">Products</a>
+                                <a href="#">Categories</a>
+                                <a href="#">About Us</a>
+                                <a href="#">FAQs</a>
+                                <a href="#">Contact Us</a>
+                            </p>
+                            <p class="footer-company-name">
+                                &copy; 2024 <a href="#">Sairam Ceramics</a>. All Rights Reserved.  
+                                Designed & Developed by: <a href="#">VPS Infotech</a>
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div><!-- end container -->
+            </div><!-- end copyrights -->
+
+        <a href="#" id="scroll-to-top" class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
+    </form>
+    
+    <!-- ALL JS FILES -->
+    <script src="js/all.js"></script>
+    <!-- Camera Slider -->
+   
+    <script src="js/jquery.easing.1.3.js"></script> 
+    <script src="js/parallaxie.js"></script>
+    
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/jquery.nicescroll.min.js"></script>
+    <!-- Contact form JavaScript -->
+    <!-- ALL PLUGINS -->
+    <script src="js/custom.js"></script>
+    <script>
+    // Get current page URL
+    var currentPage = window.location.pathname.split('/').pop();
+
+    // Loop through navbar links and set active class
+    document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+        } else {
+            link.classList.remove("active");
+        }
+    });
+</script>
+    
+</body>
+</html>

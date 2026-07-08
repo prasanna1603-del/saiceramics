@@ -1,0 +1,131 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Employee_MasterPage.master.cs" Inherits="Employee_MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+     <!-- Basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+    <!-- Site Metas -->
+    <title>Sairam Ceramics</title>  
+    <meta name="keywords" content="Sairam Ceramics, Products, Business">
+    <meta name="description" content="Sairam Ceramics - Your one-stop shop for quality products.">
+    <meta name="author" content="Sairam Ceramics">
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="images/slogo.jpg" />
+    <link rel="apple-touch-icon" href="images/slogo.jpg">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    
+    <script src="js/modernizr.js"></script> <!-- Modernizr -->
+
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+     <form id="form1" runat="server">
+        <!-- LOADER -->
+        <div id="preloader">
+            <div id="main-ld">
+                <div id="loader"></div>  
+            </div>
+        </div><!-- end loader -->
+    
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container-fluid">
+                <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                    <img class="img-fluid" src="images/slogo.jpg" alt="" style="width: 100px; height: 100px;" />
+                </a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fa fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="Employee_HomePage.aspx">Home</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="View_work_Area.aspx">Work Area</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="view_Products.aspx">Products</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="view_dealer_details.aspx">Dealers</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="send_wrk_photos.aspx">Send Work Details</a></li>
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="Emp_Login.aspx">Log Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+   
+        <!-- Footer -->
+            <div class="copyrights">
+                <div class="container-fluid">
+                    <div class="footer-distributed">
+                        <div class="footer-left">
+                            <p class="footer-links">
+                                <a href="#">Home</a>
+                                <a href="#">Products</a>
+                                <a href="#">Categories</a>
+                                <a href="#">About Us</a>
+                                <a href="#">FAQs</a>
+                                <a href="#">Contact Us</a>
+                            </p>
+                            <p class="footer-company-name">
+                                &copy; 2024 <a href="#">Sairam Ceramics</a>. All Rights Reserved.  
+                                Designed & Developed by: <a href="#">VPS Infotech</a>
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div><!-- end container -->
+            </div><!-- end copyrights -->
+
+
+        <a href="#" id="scroll-to-top" class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
+    </form>
+    
+    <!-- ALL JS FILES -->
+    <script src="js/all.js"></script>
+    <!-- Camera Slider -->
+    <script src="js/jquery.mobile.customized.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script> 
+    <script src="js/parallaxie.js"></script>
+    <script src="js/headline.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/jquery.nicescroll.min.js"></script>
+    <!-- Contact form JavaScript -->
+    <script src="js/jqBootstrapValidation.js"></script>
+    <script src="js/contact_me.js"></script>
+    <!-- ALL PLUGINS -->
+    <script src="js/custom.js"></script>
+    <script>
+    // Get current page URL
+    var currentPage = window.location.pathname.split('/').pop();
+
+    // Loop through navbar links and set active class
+    document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+        } else {
+            link.classList.remove("active");
+        }
+    });
+</script>
+</body>
+</html>
